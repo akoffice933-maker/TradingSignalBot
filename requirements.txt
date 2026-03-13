@@ -1,0 +1,19 @@
+# Telegram Bot  
+aiogram 
+  
+# MongoDB  
+motor 
+pymongo 
+  
+# HTTP Client  
+aiohttp 
+  
+# Configuration  
+python-dotenv 
+  
+# Logging  
+colorlog 
+  
+# Testing  
+pytest 
+pytest-asyncio

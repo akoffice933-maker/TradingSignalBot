@@ -1,0 +1,26 @@
+{
+  "name": "trading-signal-bot",
+  "version": "1.0.0",
+  "description": "Trading signal bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "dev:fast": "node -r ts-node/register/transpile-only src/index.ts",
+    "healthcheck": "node -r ts-node/register/transpile-only src/index.ts --healthcheck",
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "mongoose": "^8.0.0",
+    "telegraf": "^4.15.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "totalInputFiles": 6,
+  "totalOutputFiles": 6,
+  "droppedFiles": 0,
+  "renamedFiles": 0,
+  "duplicatePaths": 0,
+  "hasReadme": true,
+  "issues": [],
+  "outputPathsPreview": [
+    "README.md",
+    "src/index.ts",
+    "src/bot.ts",
+    "src/strategy.ts",
+    "src/dataAccess.ts",
+    "src/config.ts"
+  ]
+}
